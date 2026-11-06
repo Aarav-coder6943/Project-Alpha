@@ -1,0 +1,27 @@
+# Python
+server/.venv/
+server/__pycache__/
+server/**/__pycache__/
+server/project-alpha.db
+server/*.db
+server/uploads/
+backup-*/
+
+# Node / Next
+web/node_modules/
+web/.next/
+web/out/
+next-env.d.ts
+
+# Env
+server/.env
+*.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs
+*.log
