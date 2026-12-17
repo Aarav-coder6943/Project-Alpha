@@ -1,4 +1,4 @@
-﻿# Project Alpha — AI Visual Project OS
+# Project Alpha — AI Visual Project OS
 
 An AI operating system for projects. Dump messy ideas, screenshots, links, and random thoughts — Project Alpha transforms everything into an intelligent visual graph where every card is actionable, agents execute work directly from nodes, and the graph is the single source of truth.
 
@@ -171,3 +171,7 @@ Project Alpha is the **planner**; the coding provider is the **worker**.
 - Layout drags are persisted; brain-dump and expand place new cards near the source
 - AI Dump and Expand are **transactional** — a failed call rolls back cleanly, and orphaned leftovers can be removed from the canvas right-click menu
 - The mock provider lets the whole stack run with zero keys so you can evaluate the UX first
+
+---
+
+**About the author:** I'm Aarav, a 15-year-old developer, and this project is one of my self-taught experiments. Found a bug or have an idea? Open an issue â€” I'd love to hear it.
