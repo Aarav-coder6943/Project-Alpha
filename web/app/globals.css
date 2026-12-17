@@ -1,0 +1,267 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #09090f;
+  --color-panel: #101018;
+  --color-panel-2: #16161f;
+  --color-line: rgba(255, 255, 255, 0.08);
+  --color-glass: rgba(255, 255, 255, 0.035);
+  --color-glass-strong: rgba(255, 255, 255, 0.07);
+  --color-accent: #7c6cf0;
+  --color-accent-soft: rgba(124, 108, 240, 0.16);
+  --color-ok: #34d399;
+  --color-warn: #fbbf24;
+  --color-danger: #f87171;
+  --color-info: #60a5fa;
+  --color-muted: #8b8ba3;
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+  background: var(--color-ink);
+  color: #e8e8f0;
+  font-family: var(--font-sans);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.glass {
+  background: var(--color-glass);
+  border: 1px solid var(--color-line);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.glass-strong {
+  background: var(--color-glass-strong);
+  border: 1px solid var(--color-line);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+/* ---------- React Flow dark overrides ---------- */
+.react-flow {
+  --xy-edge-stroke: rgba(255, 255, 255, 0.28);
+  --xy-edge-stroke-width: 1.5;
+}
+.react-flow__controls {
+  box-shadow: none;
+  border: 1px solid var(--color-line);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.react-flow__controls button {
+  background: rgba(20, 20, 30, 0.85);
+  border-bottom: 1px solid var(--color-line);
+  color: #c8c8dd;
+  width: 28px;
+  height: 28px;
+}
+.react-flow__controls button:hover {
+  background: rgba(40, 40, 60, 0.9);
+}
+.react-flow__controls button svg {
+  fill: currentColor;
+}
+.react-flow__minimap {
+  border: 1px solid var(--color-line);
+  border-radius: 12px;
+  overflow: hidden;
+  background: rgba(16, 16, 24, 0.7);
+}
+.react-flow__minimap-mask {
+  fill: rgba(9, 9, 15, 0.7);
+}
+.react-flow__handle {
+  width: 9px;
+  height: 9px;
+  background: #7c6cf0;
+  border: 2px solid #0a0a10;
+  opacity: 0.75;
+  transition: opacity 0.15s ease;
+}
+.react-flow__handle:hover {
+  opacity: 1;
+}
+.react-flow__edge-path {
+  transition: stroke 0.2s ease;
+}
+.react-flow__edge.selected .react-flow__edge-path {
+  stroke: #7c6cf0;
+}
+
+/* ---------- misc ---------- */
+.input {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid var(--color-line);
+  background: rgba(0, 0, 0, 0.25);
+  padding: 8px 10px;
+  font-size: 13px;
+  color: #e8e8f0;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.input:focus {
+  border-color: rgba(124, 108, 240, 0.6);
+  box-shadow: 0 0 0 3px rgba(124, 108, 240, 0.15);
+}
+.input::placeholder {
+  color: #5a5a72;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 7px 12px;
+  border: 1px solid var(--color-line);
+  background: rgba(255, 255, 255, 0.05);
+  color: #d5d5e8;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+  white-space: nowrap;
+}
+.btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.16);
+}
+.btn:active {
+  transform: scale(0.97);
+}
+.btn-primary {
+  background: linear-gradient(135deg, #7c6cf0, #5b4bd6);
+  border-color: rgba(124, 108, 240, 0.5);
+  color: #fff;
+}
+.btn-primary:hover {
+  background: linear-gradient(135deg, #8d7ef5, #6a5ae0);
+}
+.btn-danger {
+  color: #f87171;
+  border-color: rgba(248, 113, 113, 0.3);
+}
+.btn-danger:hover {
+  background: rgba(248, 113, 113, 0.12);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border-radius: 999px;
+  padding: 2px 9px;
+  font-size: 11px;
+  font-weight: 500;
+  border: 1px solid var(--color-line);
+  background: rgba(255, 255, 255, 0.04);
+  color: #b9b9cf;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+.shimmer {
+  background: linear-gradient(90deg, rgba(255,255,255,0.04) 25%, rgba(255,255,255,0.1) 50%, rgba(255,255,255,0.04) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+}
+
+@keyframes pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.8);
+  }
+}
+.pulse-dot {
+  animation: pulse-dot 1.6s ease-in-out infinite;
+}
+
+/* ---------- mobile safe areas ---------- */
+.safe-top { padding-top: env(safe-area-inset-top, 0px); }
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom, 0px); }
+.safe-left { padding-left: env(safe-area-inset-left, 0px); }
+.safe-right { padding-right: env(safe-area-inset-right, 0px); }
+
+/* hide scrollbar on mobile nav pill rows */
+.scrollbar-none { -ms-overflow-style: none; scrollbar-width: none; }
+.scrollbar-none::-webkit-scrollbar { display: none; }
+
+/* ---------- mobile bottom nav ---------- */
+.mobile-nav {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  background: rgba(12,12,19,0.95);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  padding: 4px 0;
+  padding-bottom: max(4px, env(safe-area-inset-bottom));
+}
+
+.mobile-nav-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 4px 12px;
+  font-size: 10px;
+  color: #8b8ba3;
+  background: none;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.15s;
+  -webkit-tap-highlight-color: transparent;
+}
+.mobile-nav-btn:active { opacity: 0.7; }
+.mobile-nav-active { color: #7c6cf0; }
+
+/* ---------- mobile canvas floating toolbar override ---------- */
+@media (max-width: 639px) {
+  .react-flow__controls { display: none !important; }
+  .react-flow__minimap { display: none !important; }
+}
+
+/* ---------- mobile-friendly touch targets ---------- */
+@media (max-width: 768px) {
+  .react-flow__handle {
+    width: 14px;
+    height: 14px;
+  }
+  .react-flow__controls button {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+/* full-screen modal override on mobile — handled via sm: breakpoint classes in components */
