@@ -2,6 +2,11 @@
 
 An AI operating system for projects. Dump messy ideas, screenshots, links, and random thoughts — Project Alpha transforms everything into an intelligent visual graph where every card is actionable, agents execute work directly from nodes, and the graph is the single source of truth.
 
+
+## Screenshots
+
+![Project Alpha - visual project canvas](docs/screenshots/ai_visual_planner.png)
+
 ## What's in this MVP
 
 - **Infinite canvas** (React Flow) with glassmorphic cards, animated dependency edges, Figma-like zoom/pan
